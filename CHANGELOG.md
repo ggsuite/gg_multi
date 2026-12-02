@@ -4,6 +4,9 @@
 
 ### Changed
 
+- Allow gg_multi_maintain 0.3: gg do maintain names the pull requests that
+  need a manual merge before the run and reports each one as soon as it is
+  open
 - Upgrade the SDK and the DNA and run migrate_doc_structure.dart
 
 ## 10.6.2 - 2026-11-19
